@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>TP3_Web</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/xp.css"/>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body>
+    <div class="window" style="margin: 32px 0px 0px 320px; width: 250px">
+      <div class="title-bar">
+        <div class="title-bar-text">
+          TP 3 Web
+        </div>
+        <div class="title-bar-controls">
+          <button aria-label="Minimize"></button>
+          <button aria-label="Maximize"></button>
+          <button aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="window-body">
+        <p>
+          Integrantes: <br><br>
+          Luciel Tejeda 122916/6<br><br>
+          Donato Palmieri 125653/4 <br><br>
+          Comision 4
+        </p>
+      </div>
+    </div>
+
+    <a href="inicio.html" style="position: fixed; top: 45px; right: 17%; text-decoration: none; display: flex; flex-direction: column; align-items: center;">
+      <div class="title-bar-controls">
+        <button aria-label="Close" style="margin: 0; transform: scale(1.2);"></button>
+      </div>
+      <p style="color: white; text-shadow: 1px 1px 2px black; margin-top: 12px; font-size: 16px;">Salir</p>
+    </a>
+
+    <div class="monitor-crt" style="display: flex; justify-content: center; align-items: center; margin-top: 175px;">
+      <iframe src="juego_p5/index.html" frameborder="0" width="800" height="400" scrolling="no"></iframe>
+    </div>
+  </body>
+</html>

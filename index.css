@@ -1,0 +1,92 @@
+*{
+  margin: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  cursor: url("img/3dwarro.cur"), auto;
+}
+
+body{
+  background-image: url("img/fondo.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #000000;
+  margin: 0;
+  min-height: 100vh;
+}
+
+a, button{
+  cursor: url("img/hcross.cur"), pointer;
+}
+
+.body_inicio{
+  background-image: url("img/fondo3.jpg");
+}
+
+.monitor-crt {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 2px solid #1a1a1a;
+}
+
+.monitor-crt iframe {
+  display: block;
+}
+
+.centro-pantalla {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.icono-xp a {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  text-shadow: 1px 1px 2px #000000;
+}
+
+@media (max-width: 1650px) {
+  html, body {
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: auto;
+  }
+
+  body {
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 40px 5% 80px 5%;
+    box-sizing: border-box;
+  }
+
+  .window {
+    position: static !important;
+    margin: 0 !important;
+    transform: none !important;
+    max-width: 95vw !important;
+  }
+
+  .window img {
+    max-width: 100%;
+    height: auto;
+  }
+
+}
